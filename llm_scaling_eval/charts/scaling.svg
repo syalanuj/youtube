@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="400" height="300" fill="#ffffff"/>
+<text x="12" y="20" font-size="13" font-weight="600" fill="#191919">Accuracy by model size, Qwen 2.5 (4-bit) vs Claude Opus</text>
+<line x1="12" x2="30" y1="36" y2="36" stroke="#257de0" stroke-width="2"/><circle cx="21" cy="36" r="3" fill="#257de0"/>
+<text x="34" y="40" font-size="10" fill="#666666">Exact match</text>
+<line x1="104" x2="122" y1="36" y2="36" stroke="#f47230" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="126" y="40" font-size="10" fill="#666666">Probability on correct answer</text>
+<rect x="276" y="32" width="8" height="8" fill="#191919" transform="rotate(45 280 36)"/>
+<text x="290" y="40" font-size="10" fill="#666666">Claude (exact)</text>
+<text x="12" y="58" font-size="11" font-weight="600" fill="#191919">Replay a change log</text>
+<line x1="40" x2="188" y1="150" y2="150" stroke="#e6e6e6" stroke-width="1"/>
+<text x="36" y="153" font-size="8" fill="#666666" text-anchor="end">0%</text>
+<line x1="40" x2="188" y1="108.0" y2="108.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="36" y="111.0" font-size="8" fill="#666666" text-anchor="end">50%</text>
+<line x1="40" x2="188" y1="66" y2="66" stroke="#e6e6e6" stroke-width="1"/>
+<text x="36" y="69" font-size="8" fill="#666666" text-anchor="end">100%</text>
+<text x="46.0" y="161" font-size="8" fill="#666666" text-anchor="middle">0.5B</text>
+<text x="73.2" y="161" font-size="8" fill="#666666" text-anchor="middle">1.5B</text>
+<text x="100.4" y="161" font-size="8" fill="#666666" text-anchor="middle">3B</text>
+<text x="127.6" y="161" font-size="8" fill="#666666" text-anchor="middle">7B</text>
+<text x="154.8" y="161" font-size="8" fill="#666666" text-anchor="middle">14B</text>
+<text x="182.0" y="161" font-size="8" fill="#666666" text-anchor="middle">Claude</text>
+<polyline fill="none" stroke="#f47230" stroke-width="2" stroke-dasharray="4 3" points="46.0,123.1 73.2,100.7 100.4,87.3 127.6,78.7 154.8,72.5"/>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="46.0,116.4 73.2,98.5 100.4,88.0 127.6,79.6 154.8,72.3"/>
+<circle cx="46.0" cy="116.4" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="73.2" cy="98.5" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="100.4" cy="88.0" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="127.6" cy="79.6" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="154.8" cy="72.3" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<rect x="178.0" y="62.0" width="8" height="8" fill="#191919" transform="rotate(45 182.0 66.0)"/>
+<text x="208" y="58" font-size="11" font-weight="600" fill="#191919">Run a SQL SUM by hand</text>
+<line x1="236" x2="384" y1="150" y2="150" stroke="#e6e6e6" stroke-width="1"/>
+<text x="232" y="153" font-size="8" fill="#666666" text-anchor="end">0%</text>
+<line x1="236" x2="384" y1="108.0" y2="108.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="232" y="111.0" font-size="8" fill="#666666" text-anchor="end">50%</text>
+<line x1="236" x2="384" y1="66" y2="66" stroke="#e6e6e6" stroke-width="1"/>
+<text x="232" y="69" font-size="8" fill="#666666" text-anchor="end">100%</text>
+<text x="242.0" y="161" font-size="8" fill="#666666" text-anchor="middle">0.5B</text>
+<text x="269.2" y="161" font-size="8" fill="#666666" text-anchor="middle">1.5B</text>
+<text x="296.4" y="161" font-size="8" fill="#666666" text-anchor="middle">3B</text>
+<text x="323.6" y="161" font-size="8" fill="#666666" text-anchor="middle">7B</text>
+<text x="350.8" y="161" font-size="8" fill="#666666" text-anchor="middle">14B</text>
+<text x="378.0" y="161" font-size="8" fill="#666666" text-anchor="middle">Claude</text>
+<polyline fill="none" stroke="#f47230" stroke-width="2" stroke-dasharray="4 3" points="242.0,147.8 269.2,143.6 296.4,131.8 323.6,124.0 350.8,125.3"/>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="242.0,146.8 269.2,141.6 296.4,133.2 323.6,122.7 350.8,125.8"/>
+<circle cx="242.0" cy="146.8" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="269.2" cy="141.6" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="296.4" cy="133.2" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="323.6" cy="122.7" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="350.8" cy="125.8" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<rect x="374.0" y="62.0" width="8" height="8" fill="#191919" transform="rotate(45 378.0 66.0)"/>
+<text x="12" y="176" font-size="11" font-weight="600" fill="#191919">Learn a hidden code rule</text>
+<line x1="40" x2="188" y1="268" y2="268" stroke="#e6e6e6" stroke-width="1"/>
+<text x="36" y="271" font-size="8" fill="#666666" text-anchor="end">0%</text>
+<line x1="40" x2="188" y1="226.0" y2="226.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="36" y="229.0" font-size="8" fill="#666666" text-anchor="end">50%</text>
+<line x1="40" x2="188" y1="184" y2="184" stroke="#e6e6e6" stroke-width="1"/>
+<text x="36" y="187" font-size="8" fill="#666666" text-anchor="end">100%</text>
+<text x="46.0" y="279" font-size="8" fill="#666666" text-anchor="middle">0.5B</text>
+<text x="73.2" y="279" font-size="8" fill="#666666" text-anchor="middle">1.5B</text>
+<text x="100.4" y="279" font-size="8" fill="#666666" text-anchor="middle">3B</text>
+<text x="127.6" y="279" font-size="8" fill="#666666" text-anchor="middle">7B</text>
+<text x="154.8" y="279" font-size="8" fill="#666666" text-anchor="middle">14B</text>
+<text x="182.0" y="279" font-size="8" fill="#666666" text-anchor="middle">Claude</text>
+<polyline fill="none" stroke="#f47230" stroke-width="2" stroke-dasharray="4 3" points="46.0,266.6 73.2,258.3 100.4,258.4 127.6,256.0 154.8,243.8"/>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="46.0,266.6 73.2,256.8 100.4,255.4 127.6,254.0 154.8,240.0"/>
+<circle cx="46.0" cy="266.6" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="73.2" cy="256.8" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="100.4" cy="255.4" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="127.6" cy="254.0" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="154.8" cy="240.0" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<rect x="178.0" y="180.0" width="8" height="8" fill="#191919" transform="rotate(45 182.0 184.0)"/>
+<text x="208" y="176" font-size="11" font-weight="600" fill="#191919">Follow flipped labels</text>
+<line x1="236" x2="384" y1="268" y2="268" stroke="#e6e6e6" stroke-width="1"/>
+<text x="232" y="271" font-size="8" fill="#666666" text-anchor="end">0%</text>
+<line x1="236" x2="384" y1="226.0" y2="226.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="232" y="229.0" font-size="8" fill="#666666" text-anchor="end">50%</text>
+<line x1="236" x2="384" y1="184" y2="184" stroke="#e6e6e6" stroke-width="1"/>
+<text x="232" y="187" font-size="8" fill="#666666" text-anchor="end">100%</text>
+<text x="242.0" y="279" font-size="8" fill="#666666" text-anchor="middle">0.5B</text>
+<text x="269.2" y="279" font-size="8" fill="#666666" text-anchor="middle">1.5B</text>
+<text x="296.4" y="279" font-size="8" fill="#666666" text-anchor="middle">3B</text>
+<text x="323.6" y="279" font-size="8" fill="#666666" text-anchor="middle">7B</text>
+<text x="350.8" y="279" font-size="8" fill="#666666" text-anchor="middle">14B</text>
+<text x="378.0" y="279" font-size="8" fill="#666666" text-anchor="middle">Claude</text>
+<polyline fill="none" stroke="#f47230" stroke-width="2" stroke-dasharray="4 3" points="242.0,232.0 269.2,231.0 296.4,225.2 323.6,232.1 350.8,195.7"/>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="242.0,242.8 269.2,230.2 296.4,226.0 323.6,234.4 350.8,196.6"/>
+<circle cx="242.0" cy="242.8" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="269.2" cy="230.2" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="296.4" cy="226.0" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="323.6" cy="234.4" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="350.8" cy="196.6" r="3" fill="#257de0" stroke="#fff" stroke-width="1.5"/>
+<text x="382" y="223.0" font-size="8" fill="#666666" text-anchor="end">coin flip</text>
+<rect x="374.0" y="180.0" width="8" height="8" fill="#191919" transform="rotate(45 378.0 184.0)"/>
+<text x="12" y="294" font-size="8.5" fill="#666666">20 items per difficulty level, averaged. Flipped labels: flipped set only.</text>
+</svg>
