@@ -46,7 +46,7 @@ Full per-level numbers, including the probability metric, are in `results/summar
 - **Claude**: Claude Opus run as a Claude Code subagent (December 2026), told to answer from its own reasoning with no code execution. It has no token probabilities, so it only has an exact-match score. It is a reference point, not a controlled API run.
 - The `flipped_labels` prompt was reworded once (the first version ended in `=>`, and the 3B model echoed the record instead of labelling it). All models were rerun on the reworded version; `claude_prompts/batch5_flipped.md` is the version used.
 
-Caveats: 20 items per cell means roughly plus or minus 10 points of noise. One model family, 4-bit quantized. Treat it as a demonstration, not a paper.
+Caveats: 20 items per cell gives a 95% range of about plus or minus 22 points, so differences under about 20 points are not reliable. One model family, 4-bit quantized. Treat it as a demonstration, not a paper.
 
 ## Run it yourself
 
